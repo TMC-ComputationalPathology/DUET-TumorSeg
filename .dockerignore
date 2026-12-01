@@ -1,0 +1,39 @@
+# secrets - passed at run time with --env-file
+.env
+
+# weights - mounted at run time
+checkpoints/
+model_checkpoints/
+
+# outputs and parity reports
+out/
+out_*/
+parity_*.csv
+
+# build leftovers and caches (the op is rebuilt inside the image)
+uni_utils/ops/build/
+uni_utils/ops/dist/
+uni_utils/ops/*.egg-info/
+**/__pycache__/
+**/.ipynb_checkpoints/
+
+.git
+
+
+# local slides - mounted at run time
+tcga_slides/
+
+# experiment leftovers (same as .gitignore)
+l1src_X1408_Y14216_t1.0.csv
+l1src_X20748_Y9604_t0.64.csv
+l1src_X4352_Y21132_t0.8.csv
+l1src_X63076_Y26064_t0.75.csv
+l1src_X68712_Y9796_t0.9.csv
+src_0p6_unique.csv
+src_X1408_Y14216_t0.4.csv
+src_X63079_Y26064_t0.5.csv
+src_X68714_Y9798_t0.55.csv
+test.ipynb
+
+# compiled op files from local builds
+*.so
